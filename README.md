@@ -88,7 +88,17 @@ All outputs were regenerated from this package on 2026-11-30 (Python 3.12, numpy
 - **Figure 9:** same components and statistics. Some components are shaded differently.
 - **Figures 1–2:** same content. One known difference: in the submitted **Figure 2, panels (c) and (f) have the two income groups' colours swapped** compared with panel (b) and the code. Low incomes are on the left in (b), but (c) and (f) label the left side "> median". Running `stylized.ipynb` gives the consistent version (left = ≤ median, blue). $S$ does not depend on which group is called high, so no reported value is affected.
 
+The notebooks in `code/` are saved with the outputs from this verification run.
+
 ## Data
 
 - `mexicojoin` and `NCOVR` are distributed with `libpysal` (`libpysal.examples`).
 - `uscountypcincome.gpkg`: county per-capita personal income, U.S. Bureau of Economic Analysis, table CAINC1, joined to county boundaries (contiguous U.S.).
+
+## Related
+
+The descriptive framework and the Mexico application that this paper builds on: [mind-the-gap-replication](https://github.com/sjsrey/mind-the-gap-replication).
+
+## License
+
+Code: BSD 3-Clause. See `LICENSE`. Data are from the public sources listed above.
