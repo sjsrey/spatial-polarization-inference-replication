@@ -8,6 +8,7 @@ keywords: [spatial polarization, inference, permutation test, percolation, PySAL
 authors:
   - family-names: Rey
     given-names: Sergio J.
+    orcid: "https://orcid.org/0000-0001-5857-9762"
     affiliation: San Diego State University
 preferred-citation:
   type: article
@@ -15,5 +16,6 @@ preferred-citation:
   authors:
     - family-names: Rey
       given-names: Sergio J.
+      orcid: "https://orcid.org/0000-0001-5857-9762"
   journal: Geographical Analysis
   year: 2026
