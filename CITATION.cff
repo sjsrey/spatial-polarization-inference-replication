@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper (preferred citation) and this software archive."
+title: "Replication code: On the distribution of spatial polarization indices"
+type: software
+license: BSD-3-Clause
+repository-code: "https://github.com/sjsrey/spatial-polarization-inference-replication"
+keywords: [spatial polarization, inference, permutation test, percolation, PySAL]
+authors:
+  - family-names: Rey
+    given-names: Sergio J.
+    affiliation: San Diego State University
+preferred-citation:
+  type: article
+  title: "On the distribution of spatial polarization indices"
+  authors:
+    - family-names: Rey
+      given-names: Sergio J.
+  journal: Geographical Analysis
+  year: 2026

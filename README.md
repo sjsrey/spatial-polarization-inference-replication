@@ -4,7 +4,7 @@ Code and data to reproduce the figures and table in
 
 > Rey, S. J. (2026). On the distribution of spatial polarization indices. *Geographical Analysis*.
 
-The paper develops asymptotic and permutation inference for the spatial polarization index $S$ introduced in Rey (2026), *Mind the gap and the map: measuring distributional and spatial income polarisation*. A packaged implementation of $S$ is available as `inequality.polarization.S` in [`inequality`](https://github.com/pysal/inequality) ≥ 1.2. Use that for new applications. The scripts here are the paper-specific code used to produce the published results.
+The paper develops asymptotic and permutation inference for the spatial polarization index $S$ introduced in Rey (2026), *Mind the gap and the map: measuring distributional and spatial income polarisation*, Spatial Economic Analysis (https://doi.org/10.1080/17421772.2025.2606783). A packaged implementation of $S$ is available as `inequality.polarization.S` in [`inequality`](https://github.com/pysal/inequality) ≥ 1.2. Use that for new applications. The scripts here are the paper-specific code used to produce the published results.
 
 ## Quick start
 
