@@ -3,6 +3,7 @@ message: "If you use this code, please cite the paper (preferred citation) and t
 title: "Replication code: On the distribution of spatial polarization indices"
 type: software
 license: BSD-3-Clause
+doi: 10.5281/zenodo.24693429
 repository-code: "https://github.com/sjsrey/spatial-polarization-inference-replication"
 keywords: [spatial polarization, inference, permutation test, percolation, PySAL]
 authors:

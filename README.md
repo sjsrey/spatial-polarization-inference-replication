@@ -1,5 +1,7 @@
 # Replication code: On the distribution of spatial polarization indices
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24693429.svg)](https://doi.org/10.5281/zenodo.24693429)
+
 Code and data to reproduce the figures and table in
 
 > Rey, S. J. (2026). On the distribution of spatial polarization indices. *Geographical Analysis*.
