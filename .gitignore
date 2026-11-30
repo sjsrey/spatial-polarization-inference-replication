@@ -1,0 +1,13 @@
+# large generated inputs (re-create with code/make_AI.py)
+*.npy
+
+# stylized example shapefile (re-created by stylized.ipynb)
+code/lattice.*
+
+.ipynb_checkpoints/
+__pycache__/
+
+# generated outputs (see reference/ for the submitted versions)
+code/*.png
+code/fig/
+code/graph_table.tex

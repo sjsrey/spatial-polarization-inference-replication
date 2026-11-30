@@ -1,0 +1,18 @@
+# Environment for the replication code
+#   conda env create -f environment.yml && conda activate spatial-polarization-inference
+name: spatial-polarization-inference
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - pandas
+  - scipy
+  - networkx
+  - matplotlib
+  - seaborn
+  - tqdm
+  - libpysal>=4.12     # libpysal.graph.Graph; example data (mexicojoin, NCOVR) downloaded on first use
+  - geopandas>=1.0
+  - mapclassify
+  - jupyterlab
